@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>
+        Biografia Teto
+    </title>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        body.fade-in {
+            opacity: 1;
+        }
+    </style>
+
+</head>
+
+<body style="margin: 10px; font-family: Arial; background-color: white; ">
+    <div style="background-color: gray; padding: 20px 0; border-radius: 20px; color: white;">
+
+        <div style="text-align: center;">
+
+            <h1>
+                Biografia Teto
+            </h1>
+
+        </div>
+
+        <div style="background-color: darkgray; padding: 20px; border-radius: 30px 30px 0 0;">
+            <ul
+                style="list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; gap: 40px; align-items: center;">
+                <li><a href="30PraUm htmlTeste.html"
+                        style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Início</a></li>
+                <li style="font-size: 18px; font-weight: bold;">|</li>
+                <li><a href="Matueparte30.html"
+                        style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Matuê</a></li>
+                <li style="font-size: 18px; font-weight: bold;">|</li>
+                <li><a href="WiuParte30.html"
+                        style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Wiu</a></li>
+                <li style=" font-size: 18px; font-weight: bold;">|</li>
+                <li><a href="TetoParte30.html"
+                        style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Teto</a></li>
+                <li style=" font-size: 18px; font-weight: bold;">|</li>
+                <li><a href="BrandãoParte30.html"
+                        style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Brandão85</a>
+                </li>
+            </ul>
+        </div>
+
+        <div style="background-color: darkgray; padding: 15px; display: flex; border-radius: 0 0 30px 30px;">
+            <a href="BioTeto.html"
+                style="color: white; text-decoration: none; padding: 10px 0; text-align: center; background-color: #555; border-radius: 5px; margin: 0 5px; flex-grow: 1;">Biografia</a>
+
+            <a href="MusicaTeto.html"
+                style="color: white; text-decoration: none; padding: 10px 0; text-align: center; background-color: #555; border-radius: 5px; margin: 0 5px; flex-grow: 1;">Músicas</a>
+
+            <a href="FotosTeto.html"
+                style="color: white; text-decoration: none; padding: 10px 0; text-align: center; background-color: #555; border-radius: 5px; margin: 0 5px; flex-grow: 1;">Fotos</a>
+        </div>
+        <div style="padding: 20px;">
+
+            <div style="text-align: center;">
+
+                <img src="https://i.ytimg.com/vi/Q_8KXG3O-O8/maxresdefault.jpg"
+                    style="width: 1000px; height: 500px; border-radius: 10px;" alt="Imagem do Teto">
+
+            </div>
+
+            <h1><b>Biografia</b></h1>
+
+            <h3 style="line-height: 1.5;">
+                Teto, nome artístico de Clériton Sávio Santos Silva, é um rapper, cantor e compositor brasileiro.
+                Natural de Jacobina, na Bahia, ele nasceu em 19 de outubro de 2001
+                e começou sua trajetória musical ainda muito jovem,
+                inspirado por gêneros como pagode, axé e MPB,
+                que ouvia em casa desde a infância.
+                Durante a pandemia, em 2020, Teto ganhou destaque na internet
+                ao publicar “prévias” — trechos de músicas — em vídeos gravados no quarto.
+                Com sua voz marcante, uso criativo de autotune
+                e beats envolventes, ele chamou a atenção nas redes sociais
+                e rapidamente conquistou uma base sólida de fãs.<br>
+
+                Em janeiro de 2021, Teto foi oficialmente anunciado
+                como integrante da gravadora 30PRAUM, criada por Matuê.
+                Pouco tempo depois, lançou o single “M4” com o próprio Matuê,
+                que viralizou e entrou no Top 5 do Spotify Brasil.<br>
+
+                Em abril do mesmo ano, lançou o EP Prévias.zip,
+                com faixas como “PayPal”, “Manhã”, “Dia Azul” e “Fashion”,
+                reforçando seu nome como uma das maiores revelações do trap brasileiro.<br>
+
+                Desde então, lançou outros sucessos como
+                “Mustang Preto”, “Fim de Semana no Rio” e “Groupies”,
+                que consolidaram sua identidade musical e impacto na cena nacional.<br>
+
+                Em 2025, lançou seu aguardado álbum de estreia,
+                intitulado "MAIOR QUE O TEMPO", dividido em duas partes:
+                uma voltada ao trap tradicional, e outra com influências de afrobeats
+                e hip-hop alternativo, mostrando sua versatilidade e amadurecimento artístico.<br>
+
+                Apesar de muitos fãs se referirem à expressão “da 30 pra 1”,
+                não existe oficialmente uma música com esse nome em sua discografia.
+                A frase é, na verdade, uma referência ao selo 30PRAUM,
+                que representa a mudança de vida e a ascensão de Teto no cenário musical.
+
+            </h3>
+
+        </div>
+    </div>
+
+    <script>
+        window.addEventListener("load", () => {
+            document.body.classList.add("fade-in");
+        });
+
+        document.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", e => {
+                const href = link.getAttribute("href");
+                if (!href || href.startsWith("#")) return;
+                e.preventDefault();
+                document.body.style.opacity = "0";
+                setTimeout(() => {
+                    window.location.href = href;
+                }, 500);
+            });
+        });
+    </script>
+
+</body>
+
+</html>

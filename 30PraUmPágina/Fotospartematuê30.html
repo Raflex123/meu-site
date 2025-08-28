@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>
+        Fotos do Matuê
+    </title>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        body.fade-in {
+            opacity: 1;
+        }
+    </style>
+
+</head>
+
+<body style="margin: 10px; font-family: Arial; background-color: white; ">
+    <div style="background-color: darkblue; padding: 20px 0; border-radius: 20px; color: white;">
+
+        <div style="text-align: center;">
+
+            <h1>Fotos do Matuê </h1>
+
+        </div>
+
+        <div style="background-color: darkgray; padding: 20px;border-radius: 30px 30px 0 0;">
+            <ul
+                style="list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; gap: 40px; align-items: center;">
+                <li><a href="30PraUm htmlTeste.html"
+                        style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Início</a></li>
+                <li style="font-size: 18px; font-weight: bold;">|</li>
+                <li><a href="Matueparte30.html"
+                        style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Matuê</a></li>
+                <li style="font-size: 18px; font-weight: bold;">|</li>
+                <li><a href="WiuParte30.html"
+                        style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Wiu</a></li>
+                <li style=" font-size: 18px; font-weight: bold;">|</li>
+                <li><a href="TetoParte30.html"
+                        style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Teto</a></li>
+                <li style=" font-size: 18px; font-weight: bold;">|</li>
+                <li><a href="BrandãoParte30.html"
+                        style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Brandão85</a>
+                </li>
+            </ul>
+        </div>
+
+        <div style="background-color: darkgray; padding: 15px; display: flex;border-radius: 0 0 30px 30px;">
+            <a href="BiografiaPartematuêteste.html"
+                style="color: white; text-decoration: none; padding: 10px 0; text-align: center; background-color: #555; border-radius: 5px; margin: 0 5px; flex-grow: 1;">Biografia</a>
+
+            <a href="Músicasmatuê30.html"
+                style="color: white; text-decoration: none; padding: 10px 0; text-align: center; background-color: #555; border-radius: 5px; margin: 0 5px; flex-grow: 1;">Músicas</a>
+
+            <a href="Fotospartematuê30.html"
+                style="color: white; text-decoration: none; padding: 10px 0; text-align: center; background-color: #555; border-radius: 5px; margin: 0 5px; flex-grow: 1;">Fotos</a>
+        </div>
+
+        <div style=" padding: 20px; ">
+
+            <div style="text-align: center;">
+                <img src="https://i.pinimg.com/1200x/25/7b/ca/257bca6ba798391e9fc243c299067441.jpg"
+                    style="width: 380px; height: 380px; border-radius: 100%;" alt="Foto do Matuê">
+
+            </div>
+
+
+            <div style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;">
+
+                <img src="https://mir-s3-cdn-cf.behance.net/projects/404/8338a7208946549.Y3JvcCwyNDgwLDE5MzksMCw2MTM.jpg"
+                    style="width: 350px; height: 350px; border-radius: 10px;" alt="Imagem do Matuê">
+
+                <img src="https://s2-g1.glbimg.com/4YCTQOs7a47qPX73Lm25vw3rows=/0x0:1600x1600/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/W/A/7wBV8eTXeqgitO5JASRg/capa-matue-mdt.jpg"
+                    style="width: 350px; height: 350px; border-radius: 10px;" alt="Imagem do Matuê">
+
+                <img src="https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/09/matue.jpg?w=1200&h=900&crop=1"
+                    style="width: 350px; height: 350px; border-radius: 10px;" alt="Imagem do Matuê">
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        window.addEventListener("load", () => {
+            document.body.classList.add("fade-in");
+        });
+
+        document.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", e => {
+                const href = link.getAttribute("href");
+                if (!href || href.startsWith("#")) return;
+                e.preventDefault();
+                document.body.style.opacity = "0";
+                setTimeout(() => {
+                    window.location.href = href;
+                }, 500);
+            });
+        });
+    </script>
+
+</body>
+
+</html>

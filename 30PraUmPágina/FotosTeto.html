@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Fotos do Teto
+        </title>
+        <meta charset="UTF-8">
+        <style>
+    body {
+        opacity: 0;
+        transition: opacity 0.5s ease;
+    }
+    body.fade-in {
+        opacity: 1;
+    }
+</style>
+
+    </head>
+       <body style="margin: 10px; font-family: Arial; background-color: white; ">
+        <div style="background-color: gray; padding: 20px 0; border-radius: 20px; color: white;">
+
+    <div style="text-align: center;">
+
+            <h1 > 
+                Fotos do Teto
+            </h1>
+
+            </div>
+           
+      <div style="background-color: darkgray; padding: 20px; border-radius: 30px 30px 0 0;">
+  <ul style="list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; gap: 40px; align-items: center;">
+    <li><a href="30PraUm htmlTeste.html" style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Início</a></li>
+    <li style="font-size: 18px; font-weight: bold;">|</li>
+    <li><a href="Matueparte30.html" style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Matuê</a></li>
+    <li style="font-size: 18px; font-weight: bold;">|</li>
+    <li><a href="WiuParte30.html" style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Wiu</a></li>
+    <li style=" font-size: 18px; font-weight: bold;">|</li>
+    <li><a href="TetoParte30.html" style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Teto</a></li>
+    <li style=" font-size: 18px; font-weight: bold;">|</li>
+    <li><a href="BrandãoParte30.html" style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Brandão85</a></li>
+  </ul>
+</div>
+
+
+
+           <div style="background-color: darkgray; padding: 15px; display: flex; border-radius: 0 0 30px 30px;">
+    <a href="BioTeto.html" style="color: white; text-decoration: none; padding: 10px 0; text-align: center; background-color: #555; border-radius: 5px; margin: 0 5px; flex-grow: 1;">Biografia</a>
+    
+    <a href="MusicaTeto.html" style="color: white; text-decoration: none; padding: 10px 0; text-align: center; background-color: #555; border-radius: 5px; margin: 0 5px; flex-grow: 1;">Músicas</a>
+    
+    <a href="FotosTeto.html" style="color: white; text-decoration: none; padding: 10px 0; text-align: center; background-color: #555; border-radius: 5px; margin: 0 5px; flex-grow: 1;">Fotos</a>
+</div>
+
+             <div style="padding: 20px;">
+
+             <div style="text-align: center;">
+
+                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYDzm-hVW12YKM8h2Mt1IT3sLH0pu4oKEcI-6GEr3Xy4alGHr_" 
+         style="width: 380px; height: 380px; border-radius: 100%;" alt="Foto do Teto">
+
+         </div>
+  <div style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;">
+
+         <img src="https://i.ytimg.com/vi/Q_8KXG3O-O8/maxresdefault.jpg" 
+            style="width: 350px; height: 350px; border-radius: 10px;" alt="Imagem do Teto">
+
+         <img src="https://akamai.sscdn.co/letras/360x360/albuns/2/4/1/9/2517221737026574.jpg" 
+          style="width: 350px; height: 350px; border-radius: 10px;" alt="Imagem do Teto">
+
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbO7Ao0l_i0aydgVXrU-VT29CBTTXmBHkgzw&s" style="width: 350px; height: 350px; border-radius: 10px;" alt="Imagem do Teto">
+
+             </div>
+             </div>
+             </div>
+
+             <script>
+    window.addEventListener("load", () => {
+        document.body.classList.add("fade-in");
+    });
+
+    document.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", e => {
+            const href = link.getAttribute("href");
+            if (!href || href.startsWith("#")) return;
+            e.preventDefault();
+            document.body.style.opacity = "0";
+            setTimeout(() => {
+                window.location.href = href;
+            }, 500);
+        });
+    });
+</script>
+
+                   
+    </body>           
+</html>
